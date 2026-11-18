@@ -10,7 +10,7 @@ curl -fsSL https://raw.githubusercontent.com/helloluxi/vimrc/main/bootstrap.sh |
 
 `bootstrap.sh` clones this repo to `~/vimrc` (or pulls if it's already there), then runs `run.sh`. Both `~/.config/nvim/` and `~/.vimrc` are installed regardless of whether `nvim`/`vim` are currently on PATH — the vim fallback is in place the moment vim is.
 
-For the shared `~/v` checkout, run `bash ~/v/run.sh`. Mac dotfiles are installed separately by `~/s/run.sh`.
+For the shared `~/v` checkout, run `bash ~/v/run.sh` to install the editor configuration. Shared terminal and search settings live in `misc/tmux.conf` and `misc/ripgreprc`. On this Mac, `~/s/run.sh` links them to `~/.tmux.conf` and `~/.ripgreprc`, expecting sibling checkouts at `~/s` and `~/v`. The shell profile sets `RIPGREP_CONFIG_PATH` to `~/.ripgreprc`. AeroSpace settings live in `~/s/configs/mac/aerospace.toml`.
 
 ## Files
 
